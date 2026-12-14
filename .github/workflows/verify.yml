@@ -1,0 +1,17 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Replay the fixtures
+        run: python3 examples/replay-events.py
+
+      - name: Run the tests
+        run: python3 -m unittest discover -s tests -v
