@@ -25,7 +25,7 @@ synthetic, and nothing in the harness calls a live API or touches a wallet.
 
 ## What this project is not
 
-- Not the official Heleket SDK and not an extension of it. This repo does not
+- Not the Heleket SDK and not an extension of it. This repo does not
   re-implement the SDK-level `(uuid, status)` dedupe; the fulfilment key here
   is the order, on the handler side.
 - Not a security audit and not a claim about the current behaviour of the live
@@ -33,7 +33,7 @@ synthetic, and nothing in the harness calls a live API or touches a wallet.
 - Not a production worker: the archive has no outbox payload, no retry counter
   and no goods-side idempotency; the resume list is rebuilt from the delivery
   history.
-- Not a bounty scope and not authorization to test any third-party system.
+- Not a bounty scope and not authorisation to test any third-party system.
 
 ## Allowed usage
 
