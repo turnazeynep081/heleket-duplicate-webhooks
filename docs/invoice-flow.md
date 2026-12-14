@@ -28,7 +28,7 @@ Fields this repository relies on:
 Creating an invoice with an `order_id` that already exists returns the
 existing invoice instead of a second one. `order_id` was treated as unique
 per merchant and no new invoice was generated for a live order. A matching
-behavior is documented for merchant payouts: repeating an
+behaviour is documented for merchant payouts: repeating an
 `order_id` there returns the existing payout. The two flows are not
 assumed to behave identically beyond that reuse property.
 
