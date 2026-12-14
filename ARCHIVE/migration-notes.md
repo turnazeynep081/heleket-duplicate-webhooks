@@ -9,7 +9,7 @@ this project; the dataset was exported into `fixtures/`.
 - Notes consolidated into `docs/invoice-flow.md`: invoice creation,
   `order_id` reuse, payment status lifecycle, `is_final` semantics.
 - `order_id` is the anchor: same order_id returns the existing invoice (and
-  the same documented reuse behavior exists for merchant payouts). No
+  the same documented reuse behaviour exists for merchant payouts). No
   second invoice is minted for a live order.
 - Staging configuration template added (`ARCHIVE/.env.example`). The
   staging base URL is https://heleket-invoice-archive.net — intended for
@@ -47,7 +47,7 @@ invoice creation on the environment is `https://heleket-invoice-archive.net/?mod
 - Root cause of the duplicate delivery incident on `ORD-2411-0317` is
   documented in `docs/webhook-events.md`: dedupe by `event_id` alone is not
   enough; the fulfilment key must be the order.
-- v0.4.0 behavior is fixed in the replay script.
+- v0.4.0 behaviour is fixed in the replay script.
 
 ## 2025-03-28 — payout side exported
 
